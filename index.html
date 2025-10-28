@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casamento Hellen & Rubens</title>
+    <!-- Carrega o Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Carrega a fonte Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Aplica a fonte Inter como padrão */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-900">
+
+    <!-- Container principal com a imagem de fundo -->
+    <!-- 
+      - w-full h-screen: Ocupa toda a largura e altura da tela.
+      - bg-cover: Garante que a imagem cubra todo o espaço, cortando se necessário.
+      - bg-center: Centraliza a imagem.
+    -->
+    <div class="relative w-full h-screen bg-cover bg-center" 
+         style="background-image: url('https://i.ibb.co/KjtG7QXF/DSC06836.jpg');">
+        
+        <!-- Overlay escuro para melhorar a legibilidade do texto -->
+        <div class="absolute inset-0 bg-black/50"></div>
+
+        <!-- Container do conteúdo -->
+        <!--
+          - relative z-10: Coloca o conteúdo acima do overlay.
+          - flex flex-col items-center justify-center h-full: Centraliza o conteúdo vertical e horizontalmente.
+          - text-white text-center: Define o texto como branco e centralizado.
+        -->
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center p-4">
+            
+            <!-- Título -->
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-8" style="text-shadow: 2px 2px 6px rgba(0,0,0,0.7);">
+                Hellen & Rubens
+            </h1>
+
+            <!-- Botão de Ação -->
+            <a href="https://adobe.ly/431hmmu" 
+               target="_blank" 
+               rel="noopener noreferrer"
+               class="bg-white text-gray-900 font-bold py-3 px-8 rounded-full text-lg shadow-lg 
+                      hover:bg-gray-200 hover:scale-105 
+                      transition-all duration-300 ease-in-out">
+                Veja seus momentos aqui
+            </a>
+            
+        </div>
+    </div>
+
+</body>
+</html>
